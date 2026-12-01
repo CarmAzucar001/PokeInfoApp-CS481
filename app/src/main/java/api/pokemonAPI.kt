@@ -1,0 +1,25 @@
+package api
+import retrofit2.http.GET
+import retrofit2.http.Path
+
+// Class that will handle the API Functions
+
+// This is the data we want to receive from the API
+data class pokemonAPI (
+    val id: Int, // Will hold the Pokemon ID
+    val name:String, // Holds the Pokemon Name
+    val weight:Int // Holds the Pokemon weight
+)
+
+interface ApiService{
+
+    // Create the Pokemon endpoint for the id
+    @GET("pokemon/{id}")
+    //Function to get the Pokemon by id
+    suspend fun getPokemonById(
+        // Path will replace {id} with the id the user provides
+        @Path("id") pokemonId:Int?)
+    :pokemonAPI // Return the data based on the id
+}
+
+
