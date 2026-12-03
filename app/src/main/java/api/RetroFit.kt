@@ -2,8 +2,6 @@
 package api
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
-
-
 object RetrofitInstance {
     //RetroFit setup for using the API
 

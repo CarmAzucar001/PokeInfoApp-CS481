@@ -4,4 +4,6 @@
     <string name="empty_error">Search can not be empty. Try Again</string>
     <string name="empty_space"> </string>
     <string name="img_desc">Image of a Pokeball</string>
+    <string name="range_error">Number has to be between 1 and 386. Try Again</string>
+
 </resources>

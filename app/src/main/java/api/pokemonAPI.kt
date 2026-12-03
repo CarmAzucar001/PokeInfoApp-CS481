@@ -14,12 +14,13 @@ data class pokemonAPI (
 interface ApiService{
 
     // Create the Pokemon endpoint for the id
-    @GET("pokemon/{id}")
+    @GET("pokemon/{name}")
     //Function to get the Pokemon by id
-    suspend fun getPokemonById(
+    suspend fun getPokemonByIdorName(
         // Path will replace {id} with the id the user provides
-        @Path("id") pokemonId:Int?)
+        @Path("name") pokemon:String?)
     :pokemonAPI // Return the data based on the id
+
 }
 
 
