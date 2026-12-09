@@ -4,5 +4,17 @@
     <string name="title">PokeInfo</string>
     <string name="start_button">Get Started</string>
     <string name="exit_button">Exit</string>
-    <string name="short_desc">Learn about some basic Pokemon information</string>
+    <string name="short_desc">Learn some basic Pokemon information</string>
+
+    <string name="favorite_button">Favorites</string>
+    <string name="back">Home</string>
+    <string name="empty_error">Search can not be empty. Try Again</string>
+    <string name="empty_space"> </string>
+    <string name="img_desc">Image of a Pokeball</string>
+    <string name="range_error">Number has to be between 1 and 386. Try Again</string>
+
+    <string name="name_title">Name:</string>
+    <string name="experience_title">Experience:</string>
+    <string name="weight_title">Weight:</string>
+    <string name="height_title">Height:</string>
 </resources>

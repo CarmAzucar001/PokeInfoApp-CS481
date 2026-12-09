@@ -8,7 +8,9 @@ import retrofit2.http.Path
 data class pokemonAPI (
     val id: Int, // Will hold the Pokemon ID
     val name:String, // Holds the Pokemon Name
-    val weight:Int // Holds the Pokemon weight
+    val weight:String, // Holds the Pokemon weight
+    val base_experience: String,//Holds the Base Experience after defeating
+    val height:String//Holds the height of the pokemon in meters
 )
 
 interface ApiService{
