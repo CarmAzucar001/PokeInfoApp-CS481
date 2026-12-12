@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#494848"
+    tools:context=".PokemonFragment"
+    >
+
+
+    <SearchView
+        android:id="@+id/SearchBar"
+        android:layout_width="419dp"
+        android:layout_height="27dp"
+        android:background="@color/white"
+        android:iconifiedByDefault="false"
+        android:queryHint="Search a pokemon"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.528"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.278">
+
+    </SearchView>
+
+    <TextView
+        android:id="@+id/ErrorView"
+        android:layout_width="469dp"
+        android:layout_height="31dp"
+        android:text="@string/empty_space"
+        android:textColor="@color/white"
+        android:textSize="17sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.538"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.413" />
+
+    <FrameLayout
+        android:id="@+id/frameLayout"
+        android:layout_width="414dp"
+        android:layout_height="159dp"
+        android:layout_marginStart="4dp"
+        android:background="@drawable/box_forest"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.876">
+
+
+        <TextView
+            android:id="@+id/kilogram"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/weight_measurement"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:translationX="370sp"
+            android:translationY="82sp" />
+
+        <TextView
+            android:id="@+id/pokemon_height"
+            android:layout_width="64dp"
+            android:layout_height="29dp"
+            android:text="@string/empty_space"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold|italic"
+            android:translationX="305sp"
+            android:translationY="110sp" />
+
+        <TextView
+            android:id="@+id/pokemon_weight"
+            android:layout_width="63dp"
+            android:layout_height="28dp"
+            android:text="@string/empty_space"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold|italic"
+            android:translationX="305sp"
+            android:translationY="80sp" />
+
+        <TextView
+            android:id="@+id/pokemonName"
+            android:layout_width="99dp"
+            android:layout_height="21dp"
+            android:text="@string/empty_space"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold|italic"
+            android:translationX="295sp"
+            android:translationY="35sp" />
+
+        <ImageView
+            android:id="@+id/pokemonSprite"
+            android:layout_width="107dp"
+            android:layout_height="112dp"
+            android:contentDescription="@string/empty_space"
+            android:translationX="20sp"
+            android:translationY="31sp" />
+
+        <ImageView
+            android:id="@+id/pokemonShinySprite"
+            android:layout_width="107dp"
+            android:layout_height="111dp"
+            android:contentDescription="@string/empty_space"
+            android:translationX="125sp"
+            android:translationY="31sp" />
+
+        <TextView
+            android:id="@+id/experience_gained"
+            android:layout_width="65dp"
+            android:layout_height="20dp"
+            android:text="@string/empty_space"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold|italic"
+            android:translationX="320sp"
+            android:translationY="60sp" />
+
+        <TextView
+            android:id="@+id/name_header"
+            android:layout_width="63dp"
+            android:layout_height="29dp"
+            android:text="@string/name_title"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold|italic"
+            android:translationX="242sp"
+            android:translationY="30sp" />
+
+        <TextView
+            android:id="@+id/experience_header"
+            android:layout_width="93dp"
+            android:layout_height="21dp"
+            android:text="@string/experience_title"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold|italic"
+            android:translationX="242sp"
+            android:translationY="60sp" />
+
+        <TextView
+            android:id="@+id/weight_header"
+            android:layout_width="73dp"
+            android:layout_height="30dp"
+            android:text="@string/weight_title"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold|italic"
+            android:translationX="240sp"
+            android:translationY="80sp" />
+
+        <TextView
+            android:id="@+id/height_header"
+            android:layout_width="73dp"
+            android:layout_height="30dp"
+            android:text="@string/height_title"
+            android:textAlignment="center"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold|italic"
+            android:translationX="242sp"
+            android:translationY="110sp" />
+
+        <TextView
+            android:id="@+id/meters"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/height_measurement"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:translationX="370sp"
+            android:translationY="110sp" />
+
+        <TextView
+            android:id="@+id/experience"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/experience_measurement"
+            android:textColor="@color/black"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:translationX="370sp"
+            android:translationY="60sp" />
+
+
+    </FrameLayout>
+
+    <FrameLayout
+        android:id="@+id/frameLayout2"
+        android:layout_width="301dp"
+        android:layout_height="159dp"
+        android:layout_marginStart="412dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.876">
+
+
+        <LinearLayout
+            android:id="@+id/first_row"
+            android:layout_width="match_parent"
+            android:layout_height="97dp"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/first_row_second_icon"
+                android:layout_width="75dp"
+                android:layout_height="93dp"
+                android:contentDescription="@string/empty_space"
+                android:translationX="75dp" />
+
+            <ImageView
+                android:id="@+id/first_row_first_icon"
+                android:layout_width="75dp"
+                android:layout_height="93dp"
+                android:contentDescription="@string/empty_space"
+                android:translationY="-90dp" />
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/box_background"
+            android:layout_width="311dp"
+            android:layout_height="183dp"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="9dp"
+            android:background="@drawable/box_backyard_dp"
+            android:contentDescription="Pokemon PC wallpaper"
+            android:scaleType="centerCrop"
+            android:translationX="-10sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.952" />
+
+        <LinearLayout
+            android:id="@+id/second_row"
+            android:layout_width="match_parent"
+            android:layout_height="93dp"
+            android:orientation="vertical"
+            android:translationY="90sp" />
+
+
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="0dp"
+        android:layout_height="45dp"
+        android:background="@android:color/holo_red_dark"
+        android:text="@string/empty_space"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="0dp"
+        android:layout_height="32dp"
+        android:background="@color/white"
+        android:text="@string/empty_space"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.116" />
+
+    <Button
+        android:id="@+id/back_button"
+        android:layout_width="110dp"
+        android:layout_height="51dp"
+        android:backgroundTint="#3466AF"
+        android:text="@string/back"
+        android:textSize="15sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.012"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/textView"
+        app:layout_constraintVertical_bias="0.023" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

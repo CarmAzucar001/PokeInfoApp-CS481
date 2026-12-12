@@ -17,4 +17,8 @@
     <string name="experience_title">Experience:</string>
     <string name="weight_title">Weight:</string>
     <string name="height_title">Height:</string>
+    <string name="weight_measurement">hg</string>
+    <string name="experience_measurement">xp</string>
+    <string name="height_measurement">m</string>
+
 </resources>

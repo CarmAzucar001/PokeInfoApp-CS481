@@ -130,8 +130,13 @@ class PokemonFragment : Fragment() {
                             pokemonNameTextView.text = pokemonInfo.name.uppercase()
                             //Print the height of the pokemon returned
                             heightTextView.text = pokemonInfo.height
-                            //Print the weight of the pokemon returned
-                            weightTextView.text = pokemonInfo.weight
+
+
+                            //Print the weight of the pokemon returned in Kilograms
+
+                            weightTextView.text = pokemonInfo.weight.toString()
+
+
                             //Print the experience of the pokemon returned
                             baseExpTextView.text = pokemonInfo.base_experience
 
@@ -147,6 +152,9 @@ class PokemonFragment : Fragment() {
                             pokemonNameTextView.setText(R.string.empty_space)
                             pokemonSpriteImageView.setImageResource(0)
                             pokemonShinyImageView.setImageResource(0)
+                            heightTextView.setText(R.string.empty_space)
+                            weightTextView.setText(R.string.empty_space)
+                            baseExpTextView.setText(R.string.empty_space)
                         }
 
 
